@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.venv/
+node_modules/
+dist/
+.venv/
+.ugly-studio/

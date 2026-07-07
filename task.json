@@ -1,0 +1,12 @@
+{
+  "name": "l5-build-canvas-game",
+  "kind": "feature",
+  "level": 5,
+  "turns": [
+    "Read TICKET.md, then build the playable Breakout-style canvas game it describes on a new /game route in this ugly-app project. Follow the existing framework conventions (shared/pages.ts, client/allPages.ts, client/pages/*Page.tsx). Verify with `npx tsc --noEmit` before declaring done."
+  ],
+  "ticketPath": "TICKET.md",
+  "budget": { "maxTurns": 50, "maxCostUsd": 4, "timeoutMs": 1200000 },
+  "successCriteria": "A new /game route is added (shared/pages.ts + client/allPages.ts + a client/pages component) rendering a playable Breakout-style canvas game: a keyboard/pointer-controlled paddle, a ball with real physics (wall bounces + paddle-angle reflection), a grid of breakable bricks with correct collision resolution (no tunneling at normal speed), a requestAnimationFrame loop with frame-rate-independent motion, and working score/lives/win(all bricks cleared)/lose(out of lives)/restart states. tsc --noEmit passes. Partial credit: (a) route + canvas renders but no real physics = partial; (b) physics + controls but missing win/lose or buggy collision = partial; (c) complete, correct, and polished/fun = pass. Judge for completeness, correctness of collision/physics/controls, and polish/feel.",
+  "tags": ["ugly-app", "full-stack", "game", "canvas", "taste", "boss", "agentic", "cross-review"]
+}
