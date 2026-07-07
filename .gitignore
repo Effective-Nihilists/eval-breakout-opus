@@ -1,7 +1,10 @@
 node_modules/
 dist/
-.venv/
-node_modules/
-dist/
-.venv/
+.DS_Store
+local/
+logs/
+coverage/
+
+# ugly-studio state (dev-server log, session/codebase index, sandbox, …) — all
+# throwaway. ARCHITECTURE.md lives at the project root and IS committed.
 .ugly-studio/
